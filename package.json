@@ -1,0 +1,14 @@
+{
+  "name": "darukaa-nature-ml-evidence-check",
+  "version": "1.0.0",
+  "description": "Evidence readiness checks for nature and climate AI workflows",
+  "type": "module",
+  "main": "src/evidence-check.js",
+  "scripts": {
+    "test": "node --test",
+    "check": "node src/cli.js examples/biodiversity-vlm-pilot.json"
+  },
+  "keywords": ["darukaa-earth", "climate-tech", "nature-intelligence", "ml-evaluation"],
+  "author": "Siva Dheeraj",
+  "license": "MIT"
+}
