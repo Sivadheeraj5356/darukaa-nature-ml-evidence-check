@@ -1,0 +1,9 @@
+{
+  "environmentalQuestion": "Identify likely native tree canopy loss inside a defined project boundary before field verification.",
+  "geospatialSource": "Public Sentinel-2 imagery and consented field photos collected by the project team.",
+  "modelOutput": "GeoJSON polygons with canopy-change score, confidence, image date, and source identifier.",
+  "groundTruthSample": "Field ecologists verify at least 30 sampled polygons across high, medium, and low confidence bands.",
+  "uncertaintyRule": "Hold outputs below 0.70 confidence for expert review before they enter a report.",
+  "impactMetric": "Measure verified canopy-change hectares and target at least 85% precision on reviewed polygons.",
+  "reviewOwner": "Darukaa ecology reviewer and engineering owner"
+}
